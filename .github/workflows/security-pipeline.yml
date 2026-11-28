@@ -8,12 +8,14 @@ on:
   # Ejecutar ante cada push
   push:
     branches:
+      - master
       - main
       - develop
 
   # Ejecutar ante Pull Requests
   pull_request:
     branches:
+      - master
       - main
       - develop
 
