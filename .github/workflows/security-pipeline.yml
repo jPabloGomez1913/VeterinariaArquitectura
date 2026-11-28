@@ -2,18 +2,24 @@
 name: CI-CD Security Pipeline
 
 # Eventos que ejecutan automáticamente el pipeline
+# Disparadores automaticos
 on:
+
+  # Ejecutar ante cada push
   push:
     branches:
       - main
       - develop
 
+  # Ejecutar ante Pull Requests
   pull_request:
     branches:
       - main
       - develop
 
+  # Permitir ejecucion manual
   workflow_dispatch:
+
 
 # Permisos mínimos del pipeline
 permissions:
